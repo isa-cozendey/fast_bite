@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Bite</title>
+</head>
+<body>
+
+    <h1>Fast Bite</h1>
+    <h2>A mordida mais rápida do mundo!</h2>
+    <button>Peça aqui...</button>
+
+    <script>
+        const botao = document.querySelector('button');
+        const subtitulo = document.querySelector('h2');
+
+        botao.addEventListener('click', () => {
+            subtitulo.innerText = "Preparando sua mordida saudável... 🥗";
+            botao.style.display = 'none';
+            alert("Pedido recebido! A FastBite já está na cozinha.");
+        });
+    </script>
+    
+</body>
+</html>
